@@ -36,4 +36,4 @@ Python (FastAPI) · Java (Spring Boot) · Node · PHP · React · TypeScript · 
 
 ## Contato
 
-[E-mail](mailto:boswilliam56@gmail.com) · [LinkedIn](https://www.linkedin.com/in/william-b%C3%B3s-1488952b4/) · [Portfólio](https://william-bos.vercel.app)
+[E-mail](mailto:boswilliam56@gmail.com) · [LinkedIn](https://www.linkedin.com/in/william-b%C3%B3s-dev/) · [Portfólio](https://william-bos.vercel.app)
