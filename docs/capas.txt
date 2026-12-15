@@ -1,0 +1,13 @@
+atendente atendente-whatsapp-ia/prints-clinica/02-conversa.png 0.135 0 0.62
+loja loja-chat-ia/prints/02-produto-tamanho.png 0.38 0 0.62
+automatizador automatizador/05-execucao-passo-a-passo.png 0.14 0 0.62
+fretamento fretamento-ordens-servico/prints/04-planilha-conferencia.png 0 0 0.62
+redacoes correcao-redacoes/prints/03-corrigindo.png 0.06 0 0.62
+exames app-agendamento-exames/prints/00-computador.png 0.19 0.05 0.62
+turismo painel-agencia-turismo/prints/fluxo.png 0 0 0.72
+ciclo servicios-recurrentes/prints/2-aprobaciones.png 0 0 0.72
+central clickup-ana/central-gestao/prints-2.0/v-quadro.png 0 0 0.72
+juntura site-institucional-tech/prints/1-inicio.png 0 0 1
+protetores pequenos-protetores/prints/1-pagina-inicial.png 0 0 1
+landings landing-pages/prints/1-frente-fria-desktop.png 0 0 1
+refino refino-esboco-ia/comparar.png 0 0 1
