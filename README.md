@@ -4,7 +4,7 @@ Desenvolvedor em **Gravataí (RS)**. Faço sistemas que tiram o trabalho repetid
 
 **📂 Portfólio com prints e demonstrações:** [william-bos.vercel.app](https://william-bos.vercel.app)
 
-Estou no 6º semestre de Ciência da Computação.
+Estou no 7º semestre de Ciência da Computação.
 
 ## O que eu faço
 
