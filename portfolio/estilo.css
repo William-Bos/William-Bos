@@ -10,6 +10,7 @@
   --mono: "Geist Mono", ui-monospace, monospace;
 }
 * { box-sizing: border-box; }
+html, body { overflow-x: clip; }
 html { scroll-behavior: smooth; }
 body {
   margin: 0; background: var(--fundo); color: var(--texto);
