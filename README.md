@@ -5,7 +5,7 @@
 **Desenvolvedor full stack · Gravataí (RS)**<br>
 Desenvolvedor na **Presto Alimentos** · 7º semestre de Ciência da Computação
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-william--bos.vercel.app-22c55e?style=for-the-badge&logo=vercel&logoColor=white)](https://william-bos.vercel.app)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://william-bos.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/william-b%C3%B3s-dev/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:boswilliam56@gmail.com)
 
